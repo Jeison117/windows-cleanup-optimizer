@@ -1,5 +1,4 @@
-# Windows Cleanup & Optimizer (Antigravity Skill)
-
+# Windows Cleanup & Optimizer
 An agent skill and PowerShell toolkit for **auditing and safely optimizing Windows 11** (disk space, developer/GPU caches, startup apps, and `services.msc` RAM usage) **without breaking gaming or software development tools**.
 
 ## Core Principles
